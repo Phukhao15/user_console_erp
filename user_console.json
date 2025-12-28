@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2023-01-15 10:59:15.358933",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-10-16 13:17:48.115038",
+ "modified_by": "Administrator",
+ "module": "itg_local",
+ "name": "user-console",
+ "owner": "Administrator",
+ "page_name": "user-console",
+ "roles": [
+  {
+   "role": "All"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "User Console"
+}
